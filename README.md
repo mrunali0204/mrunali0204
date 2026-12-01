@@ -115,18 +115,7 @@
 
 
 
-## Connect With Me  
 
-<p align="center">
-  <a href="https://github.com/mrunali0204">
-    <img src="https://img.shields.io/badge/GitHub-ff1493?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-  <a href="https://leetcode.com/u/Mrunali_Jibhakate/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
 
 
 <!-- Footer Wave -->
