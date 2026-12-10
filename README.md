@@ -1,32 +1,30 @@
-<!-- Animated Banner -->
+<!-- ═══════════════ BANNER (unchanged) ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1717,100:ff79c6&height=250&section=header&text=Hi%20I'm%20Mrunali!&fontSize=50&fontAlignY=40&desc=Electronics%20Engineering%20Student%20%7C%20DSA%20%7C%20Computer%20Graphics&descAlignY=60&animation=fadeIn&fontColor=c9d1d9" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,40:ff2e97,75:ff9a3c,100:00e5ff&height=300&section=header&text=MRUNALI&fontSize=90&fontColor=ffffff&fontAlignY=40&stroke=1a0b2e&strokeWidth=3&desc=%E2%98%85%20ELECTRONICS%20ENGINEER%20%E2%80%A2%20DSA%20%E2%80%A2%20COMPUTER%20GRAPHICS%20%E2%98%85&descSize=18&descAlignY=65&animation=twinkling" width="100%" />
 </p>
 
-
-
-<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=ff79c6&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=FF2E97&center=true&vCenter=true&width=600&height=40&lines=Building+things+that+think+and+look+good;Electronics+%2B+Code+%2B+Graphics" alt="tagline" />
 </p>
 
+<br/>
 
+## 👋 About
 
+Electronics engineering student who loves turning logic into something you can see and use.
+I'm into **data structures & algorithms**, **computer graphics**, and building web apps with **Node.js & MongoDB**.
 
-## About Me  
+<br/>
 
- **B.Tech in Electronics Engineering** 
- 
+## 🔭 Right now
 
+- 🧩 Solving DSA problems and sharpening problem-solving
+- 🎨 Exploring computer graphics, from pixels to rendering
+- 🌐 Building full-stack projects and shipping them on Vercel
 
+<br/>
 
-
-<!-- Divider -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216656971-9a208a94-59d5-4c3c-bb33-47d7e2d6b4b6.gif" width="80%" />
-</p>
-
-## Tech Stack
+## 🛠️ Stack
 
 <table>
   <tr>
@@ -84,43 +82,34 @@
   </tr>
 </table>
 
+<br/>
 
+## 📊 Activity
 
-
-
-
-## GitHub Stats
-
-![](https://nirzak-streak-stats.vercel.app/?user=mrunali0204&bg_color=0d1117&color=ff69b4&line=ff1493&point=ffb6c1&hide_border=false)<br/>
-
-
-
-
-
-<div align="center">
-
-
-<td width="50%" align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mrunali0204&theme=radical&hide_border=true&ring=ff69b4&fire=ff69b4&currStreakLabel=ff69b4" alt="GitHub Streak" />
-</td>
-
-
-<!-- Contribution Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrunali0204&bg_color=0d1117&color=ff69b4&line=ff1493&point=ffb6c1&hide_border=true&hide_border=false" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mrunali0204&show_icons=true&hide_border=true&bg_color=00000000&title_color=ff2e97&text_color=c9d1d9&icon_color=ff9a3c&ring_color=00e5ff" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrunali0204&layout=compact&hide_border=true&bg_color=00000000&title_color=ff2e97&text_color=c9d1d9" />
 </p>
 
-
-
-
-
-
-
-
-
-<!-- Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ff1493&height=120&section=footer"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mrunali0204&background=00000000&ring=ff2e97&fire=ff9a3c&currStreakLabel=00e5ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ff2e97&dates=8b949e&stroke=00000000&hide_border=true" alt="GitHub Streak" />
 </p>
 
-✨ *Learning every day. Improving every commit.* ✨
+<br/>
+
+## 📫 Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-ff2e97?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-ff9a3c?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <sub><i>Learning every day. Improving every commit.</i></sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:ff9a3c,100:ff2e97&height=90&section=footer" width="100%" />
+</p>
