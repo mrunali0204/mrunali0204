@@ -16,15 +16,15 @@ I'm into **data structures & algorithms**, **computer graphics**, and building w
 
 <br/>
 
-## 🔭 Right now
+##  Right now
 
-- 🧩 Solving DSA problems and sharpening problem-solving
-- 🎨 Exploring computer graphics, from pixels to rendering
-- 🌐 Building full-stack projects and shipping them on Vercel
+-  Solving DSA problems and sharpening problem-solving
+-  Exploring computer graphics, from pixels to rendering
+-  Building full-stack projects and shipping them on Vercel
 
 <br/>
 
-## 🛠️ Stack
+##  Stack
 
 <table>
   <tr>
@@ -84,7 +84,7 @@ I'm into **data structures & algorithms**, **computer graphics**, and building w
 
 <br/>
 
-## 📊 Activity
+##  Activity
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=mrunali0204&show_icons=true&hide_border=true&bg_color=00000000&title_color=ff2e97&text_color=c9d1d9&icon_color=ff9a3c&ring_color=00e5ff" />
